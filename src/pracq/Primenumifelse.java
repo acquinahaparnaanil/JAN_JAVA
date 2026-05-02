@@ -1,0 +1,27 @@
+package pracq;
+
+import java.util.Scanner;
+
+public class Primenumifelse {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		System.out.println("Enter a number"); 
+		Scanner sc= new Scanner(System.in);
+		int num =sc.nextInt();  
+		
+		int count = 0;
+		
+		for(int i=21; i<=num; i++)
+		{
+			if(num%i==0)
+				count++;
+		}
+		if(count==2)
+			System.out.println("Prime number");
+		else
+			System.out.println("Not a prime number");
+			}
+
+}
